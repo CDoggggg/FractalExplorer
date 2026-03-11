@@ -1,0 +1,6 @@
+#include "winresrc.h"
+#include "resID.h"
+
+ICON_ID                 ICON        "../assets/icon/triangleIcon.ico"
+VERTEX_SHADER_ID        RCDATA      "../assets/shaders/basic.vert"
+FRAGMENT_SHADER_ID      RCDATA      "../assets/shaders/basic.frag"
